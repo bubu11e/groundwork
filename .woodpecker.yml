@@ -12,7 +12,7 @@ steps:
     image: python:3.14-alpine
     commands:
       - apk add --no-cache git
-      - pip install ansible==14.0.0 --quiet
+      - pip install ansible==15.1.0 --quiet
       # workaround: Woodpecker workspaces are world-writable; Ansible refuses to
       # load ansible.cfg from such directories as a security measure, which breaks
       # collections_path. Stripping world-write permission restores normal cfg
