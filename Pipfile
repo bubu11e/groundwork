@@ -5,9 +5,9 @@ name = "pypi"
 
 [packages]
 pre-commit = "*"
-ansible = "==14.7.0"
+ansible = "==15.1.0"
 
 [dev-packages]
 
 [requires]
-python_version = "3.12"
+python_version = "3.14"

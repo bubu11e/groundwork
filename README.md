@@ -7,7 +7,7 @@ Ansible playbooks to provision a macOS developer workstation: Homebrew packages/
 ## Prerequisites
 
 - macOS
-- Python 3.12
+- Python 3.14
 - [Pipenv](https://pipenv.pypa.io/)
 
 ## Setup
